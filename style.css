@@ -294,6 +294,17 @@ ul {
   background-color: #e6e6e6;
 }
 
+.gallery-item {
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 /* =====================================
    8. חלק אמצעי (About Section)
    ===================================== */
@@ -473,6 +484,11 @@ ul {
 .nav-button.primary:hover {
   background-color: #6a2a9e;
   transform: translateY(-2px);
+}
+
+.nav-button:focus {
+  outline: 2px solid #4B0082;
+  outline-offset: 3px;
 }
 
 /* =====================================
