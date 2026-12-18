@@ -279,6 +279,9 @@ ul {
 }
 
 .gallery-item {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
   aspect-ratio: 1;
   background-color: #f0f0f0;
   border-radius: 15px;
@@ -294,15 +297,30 @@ ul {
   background-color: #e6e6e6;
 }
 
-.gallery-item {
-  overflow: hidden;
-}
-
 .gallery-item img {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.section-title-center {
+  text-align: center;
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.gallery-subtitle {
+  width: fit-content;
+  margin: 50px auto 0;
+  background-color: #4B0082;
+  color: #ffffff;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-size: 1.3em;
 }
 
 /* =====================================
