@@ -803,6 +803,10 @@ ul {
   padding: 20px;
 }
 
+.workshop-images .about-image-container {
+  max-width: 380px;
+}
+
 .workshop-single-image {
   width: 100%;
   max-width: 350px;
