@@ -436,6 +436,16 @@ ul {
   padding-bottom: 60px;
 }
 
+.footer-section li a {
+  color: #4B0082;
+  text-decoration: underline;
+}
+
+.footer-section li a:hover {
+  color: #6a2a9e;
+}
+
+
 /* =====================================
    12. קטע יצירת קשר
    ===================================== */
